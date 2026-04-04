@@ -169,7 +169,7 @@ const Navbar = () => {
 
             {/* Terminal Command Button */}
             <a 
-              href="https://linkedin.com/in/prathamesh-ingle" 
+              href="https://linkedin.com/in/sanketbochare" 
               target="_blank" 
               rel="noreferrer"
               className="relative flex items-center justify-center px-6 py-2.5 bg-transparent border border-[#ff8c00] text-[#ff8c00] font-mono text-xs font-bold tracking-widest overflow-hidden group hover:shadow-[0_0_20px_rgba(255,140,0,0.4)] transition-all duration-300 rounded-sm"
@@ -227,7 +227,7 @@ const Navbar = () => {
 
           {/* Mobile Contact */}
           <a 
-            href="https://linkedin.com/in/prathamesh-ingle" 
+            href="https://linkedin.com/in/sanketbochare" 
             target="_blank" 
             rel="noreferrer"
             onClick={() => setIsOpen(false)} 
